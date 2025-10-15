@@ -1,0 +1,21 @@
+What Is PHP?
+PHP is a general purpose scripting language geared toward web development.
+
+It's an Interpreted server-side language.
+Can be written alongside HTML within PHP tags <?php?>
+Often used with relational databases such as MySQL
+Relatively easy language to learn.
+
+
+How PHP Works: 2/10/2025:
+i). Browser sends a request to the server.
+ii). PHP code is processed.
+iii). Servers sends HTML back to the browser.
+
+
+Setting Up A PHP Environment:
+PHP Is often associated with the LAMP stack {Linus, Apache, MySQL, PHP}
+
+Tools such as XAMPP & MAMP gives you everything you need to develop PHP websites and applications on your local machine including a MySQL database.
+
+When ready, you setup your production server on a web host such as Linode.

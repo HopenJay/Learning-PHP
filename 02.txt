@@ -1,0 +1,44 @@
+PHP DATA TYPES:
+- String    Series of characters surrounded by quotes. e.g. $name = 'Brad'; 
+
+- Integer   Whole numbers. e.g. $age = 40;
+
+- Float     Decimal numbers. e.g. $cash_on_hand = 20.75;
+
+- Boolean   true or false .e.g. $has_kids = true, var_dump($has_kids);
+
+- Array     Special variable, which can hold more than one value
+
+- Object    An Instance of a class
+
+- NULL      Empty variable
+- Resource  Special variable that holds a resource.
+
+
+Variable Rules n Naming Convention:
+- Variables must be prefixed with $
+- Variables must start with a letter or the undrscore operator
+- Variables can't start with a numbers
+- Variables can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+- Variables are case-sensitive ($name and $NAME are two dufferent variables).
+
+Note: Php is mostly written in kebab_case{all lowercase}. e.g. a_camel.
+
+Concantenation, Doublequotes and Interpolation:
+Concantenation: In PHP is jxt like JS except we're using '.' instead of '+'. e.g. echo $name . ' is ' . $age . ' years old';
+
+Doublequotes: We can also use double-quotes. e.g. echo "$name is $age years old";
+
+Arithmetic:
+Addition: e.g. $x = '5' + '5'; var_dump($x);
+
+Subtraction: e.g. echo 10 - 5; 
+
+Multiplication: e.g. echo 5 * 6; 
+
+Division: e.g. echo 10 / 2;
+
+Modulus/Remainder: e.g. echo 10 % 3; 
+
+CONSTANT:
+This are sorta like variables that are only used when you know for a fact that you're never gonna change the value pair. e.g. define('HOST', 'localhost'); define('DB_NAME', 'dev_db');

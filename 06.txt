@@ -1,0 +1,14 @@
+What are functions?
+Functions are basically blocks of code that you can name and you can run anywhere.
+
+Function scope:
+Functions have their own scope that's different from the global scope. In PHP if you want to access a variable in the global scope so that it'll be available in the function scope, you use the global property.
+
+Argument and Parameter:
+Argument is when you're defining the function and defining what goes into it, that's an argument. .e.g. function regUser($email)
+
+Parameter: when you're passing a value into the function when calling that's a parameter .e.g. regUser('Brad');
+
+NOTE: usually when you have a function you have a return value.
+
+Note: PHP arrow function uses 'fn' instead of 'function'    

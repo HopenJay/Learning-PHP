@@ -1,0 +1,20 @@
+Note: The closing tag is absolutely optional except when you're planning to write code after it. Such as html, e.t.c
+
+Single-line n Mutliple-line comment is basically the same s in js.
+"//" & "/**/"
+
+Note: semi-colon is very important in php.
+
+Syntax's to echo to the website and used for debugging.
+echo - Output strings, numbers, html, e.t.c. You can do multiple values/arguements e.g. "echo 123, 'Hello', 10.5;".
+
+print - works like echo, but can only take in a single argument/value.
+Note: You can use parenthese for print n echo but it's not optional. e.g. "print 123;".
+
+print_r() - prints single values anmd arrays. e.g. print_r('Hello');, print_r(['Hello', 1, 2, 3]);
+
+var_dump() - returns more info like data type and length e.g. var_dump('hello'); var_dump(true);
+
+var_export() - similar to var_dump(), Outputs a string representation of a variable. e.g. var_export('Hello');
+
+NOTE: This are usually used for debugging, printing of output n studds like that.

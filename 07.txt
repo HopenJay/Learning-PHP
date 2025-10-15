@@ -1,0 +1,65 @@
+Array functions is basically useful for getting information on a spcific array or adding to it, or moving to/throug it, manipulating the data, filtering through it and whatever it is that I want ot do. There is a function to do pretty much anything with a data inside an array.
+
+Get length: We use 'count()' to get the length of an array. e.g. echo count($fruits);
+
+Search array: We use 'in_array()' to search for value in an array to check if it's there. e.g. var_dump(in_array('apple', $fruits)); Note: Is usually used with f statements when looking for a specific value, by that time I don't think you need to add var_dump for it to sure
+
+Add to array: 
+To the ending: $array[] = 'value'.e.g. $fruits[] = 'grape';
+To the ending: You can use 'array_push()' to add more than one value to the array. e.g. array_push($furits, 'blueberry', 'strawberry');
+To the beginning: You can use 'array_unshift()' to add values in the biginning of the array.e.g. array_unshift($fruits, 'mango');
+
+Remove from array:
+From the end: We use 'array_pop()' to remove the value that is at the end.e.g.array_pop($fruits);
+From the beginning:'array_shift()' is used to remove the value that is at the beginning of the array.e.g.array_shift($fruits);
+To remove specific values: 'unset($array[i])' is used to remove specifc values fron the array. Note: It also removes the index as well.e.g. unset($fruits[2]);
+
+Split into chunks: 'array_chunk($array, number of chunked arrays u want)' is used to To split your array into chunk with each chunk becoming a nested array, with new indexes.e.g. $chunked_array = array_chunk($fruits, 2);
+print_r($chunked_array); //
+
+Concantenate/Merge arrays:
+Using array_merge: 'array_merge($arr1, $arr2)' is used to merge two arrays together n saved the in a variable. e.g.
+$arr1 = [1,2,3];
+$arr2 = [4,5,6];
+
+$arr3 = array_merge($arr1, $arr2);
+print_r($arr3); 
+
+Using the spread operator: '[..$arr1, ..$arr2]' just like array_merge is used to merge arrays together and save them in a variable. e.g.
+$arr4 = [...$arr1, ...$arr2];
+print_r($arr4); //Note: The spread operator is also used in js.
+
+Combining Arrays: We use 'array_combine($arr1, $arr2)' to combine arrays. array_combine essentially juat uses the first value as key and the second value as values/property in the array. e.g. 
+$a = ['green', 'red', 'yellow'];
+$b = ['avocado', 'apple', 'banana'];
+
+$c = array_combine($a, $b);
+print_r($c);
+echo('<br>');
+
+Getting n array of just keys: Incase you ever need an array of jxt keys we use 'array_keys($arr)' to get n array of just keys. e.g. $keys = array_keys($c);
+print_r($keys);
+
+Flipping an array: 'array_flip($arr)' is used to flip n array key n value. So that the value becomes key n key becomes value.e.g. $flipped = array_flip($c);
+print_r($flipped);
+
+Creating a range of numbers: 'range()' is used to create a range of array of numbers.e.g. $numbers = range(1,20); //To give a range of numbers
+
+print_r($numbers);
+echo('<br> <br>');
+
+Map: simply put 'array_map()' is used to loop through an array to perform instructions, once through it reassings the array to a new variablee.g. $new_numbers = array_map(function($number) {
+    return "Number ${number}";
+}, $numbers);
+
+print_r($new_numbers);
+echo('<br> <br>');
+
+Filter: It loops through an array n filters it or performs operations on it through boolean results (true or false).e.g. $less_than_10 = array_filter($numbers, fn($number) => $number <= 10);
+print_r($less_than_10);
+echo('<br> <br>');
+
+Reduce: simply put it accumulates an array or it returns the total value of an array, dependant ont the instruction given to it.e.g. $sum = array_reduce($numbers, fn($carry, $number) => $carry + $number); Note: In php, $carry is the index.
+
+var_dump($sum);
+NOTE TO SELF: need to learn n use map, filter n reduce more.

@@ -1,0 +1,6 @@
+This generally have to do with making your website secure from parsing. To prevent it from being hacked or security comporimise.
+
+Ways to sanitize your inputs:
+htmlspecialchar: syntax: e.g. htmlspecialchars($_POST['name']), htmlspecialchars($_SERVER['PHP_SELF']).
+ filter_input: syntax: e.g.filter_input(INPUT_POST, 'name', FILTER_SANITIZE_SPECIAL_CHARS). Note: because it's a '$_POST' method we use 'INPUT_POST' but if it was a '$_GET' we would have used 'INPUT_GET'. Note to self: The 'name' string is gotten from 'form' 'name' 'attribute'.
+ filter-var: filter-var doesn't necessarily have to be used for input, it can just be used for regular validation. e.g  $name = filter_var($_POST['name'], FILTER_SANITIZE_SPECIAL_CHARS);

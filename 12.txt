@@ -1,0 +1,13 @@
+Cookies
+Cookies are a mechanism for storing data in the remote browser and thus tracking or identifying return users. You can set specific data to be stored in the browser, and then retrieve it when the user visits the site again.
+
+NOTE: Cookies are stored in the client browsers, so you don't really want to have sensitive data in cookies.
+Cookies are generally good for wanting to remember basic user's info(not sensitive info). In case they come back to the site.
+Syntax:
+setcookie('name', 'Brad', time() + 86400 * 30);
+Note: Brad is the value of name. The time() function represents the current time of the day, '86400', is 24hrs in seconds '30' represents 30 days.
+if(isset($_COOKIE['name'])) {
+    echo $_COOKIE['name'];
+}
+
+setcookie('name', '', time() - 86400)

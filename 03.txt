@@ -1,0 +1,62 @@
+What are Arrays:
+Arrays are data type or data structure that holds multiple value and there's different types of array.
+
+There're two different ways to create arrays:
+Creating with just the square bracket: e.g. $numbers = [1,44,55,22]; 
+
+Creating with the array function: e.g. $fruits = array('apple', 'orange', 'pear');
+
+Simple Array: This is just basically creating an array with the assign rule n syntax assign in the array functions noothing more nothing less.
+e.g. $numbers = [1,44,55,22];, $fruits = array('apple', 'orange', 'pear');
+
+To view an Array:
+print_r($var): e.g. print_r($numbers);, var_dump($numbers);
+
+NOTE: Arrays're always going to be zero-based.
+
+Printing out Indexes: This have to do with printing out a specific part of your array. e.g. echo $fruits[1];
+
+ASSOCIATIVE ARRAY:
+This are arrays where you can create your own index. e.g. $colors = [
+    1 => 'red',
+    4 => 'blue',
+    6 => 'green'
+];
+
+echo $colors[4];
+NOTE: In most cases of associative array, you're going to hve strings as keys because that makes more sense. e.g. 
+$hex = [
+    'red' => '#f00',
+    'blue' => '#00f',
+    'green' => '#0f0'
+];
+
+echo $hex['blue'];
+
+Note: A lot of times associative array is used for tabular data, especially when I'm working with databases, where I have blog post or users or stuffs like that.
+
+Fun fact: Associative array is basically like javascript object except for brackets ovr curly braces n use of fat arrow instead of colon apart frm taht it's pretty much same idea.
+
+Multidimensional Array:
+This are basically array within arrays. e.g. $people = [
+    [
+        'first_name' => 'Brad',
+        'last_name' => 'Traversy',
+        'email' => 'brad@gmail.com'
+    ],
+    [
+        'first_name' => 'John',
+        'last_name' => 'Doe',
+        'email' => 'john@gmail.com'
+    ],
+    [
+        'first_name' => 'Jane',
+        'last_name' => 'Doe',
+        'email' => 'jane@gmail.com'
+    ]
+];
+
+echo $people[1]['email'];
+
+Turning it to JSON data:
+e.g. var_dump(json_encode($people));. n there's also json_decode if u have a json object that you want to turn to an associatiive array.

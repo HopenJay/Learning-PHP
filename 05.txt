@@ -1,0 +1,28 @@
+What Are Loops:
+Loops are basically used to execute a piece of code while a specific condition is met.
+There are different types of loop:
+for Loop: syntax:
+for{initialize; condition; increment} {
+    // code to be executed.
+}
+
+while loop: We have a while n our conditions as long as the condition is met the loop stops running. Syntax:
+while (conditional) {
+    code to be executed
+}
+
+Do While Loop:
+do....while loop will always execute the block of code once, even if the condition is false.
+Do While Loop Syntax:
+do {
+    code to be executed
+} while (condition);
+
+
+Foreach Loop:
+This's specifically or mostly used for arrays. And it's what I'm probably gonna use more than the other ones, cus I'm constantly dealing with arrays in php,.
+
+Foreach Loop Syntax:
+foreach ($array as $value) {
+    code to be executed
+}

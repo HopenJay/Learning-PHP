@@ -1,0 +1,11 @@
+Superglobals:
+Built in variables that are always available in all scopes.
+
+$_GET - Contains information about variables passed through a URL or a form.
+$_POST - Contains information about variables passed  through a form.
+$_COOKIE - Contains Information about variables passed through a cookie.
+$_SESSION - Contains Information about variables passed through a session.
+$_SERVER - Contains information about the server environment.
+$_ENV - Contains Information about the environment variiables.
+$_FILES - Contains Information about files uploaded to the script.
+$_REQUEST - Contain Information about variables passed through the form or URL.

@@ -1,0 +1,49 @@
+<?php
+// for loop
+for($x = 0; $x <= 10; $x++) {
+    echo 'Number ' . $x. '<br>';
+}
+
+// while loop
+$x = 1;
+
+while($x <= 15) {
+    echo 'Number ' . $x . '<br>';
+    $x++;
+}
+
+// Do While Loop
+$x = 1;
+
+do {
+    echo 'Number ' . $x . '<br>';
+    $x++;
+} while ($x <= 5);
+
+$posts = ['First Post', 'Second Post', 'Third Post'];
+
+for($x = 0; $x < count($posts); $x++) {
+    echo $posts[$x];
+}
+
+
+foreach($posts as $post) {
+    echo $post;
+}
+
+// IF u want the index.
+foreach($posts as $index => $post) {
+    echo $index + 1 . ' - ' . $post . '<br>';
+}
+
+// Using the foreach loop for associative array
+$person = [
+    'first_name' => 'Brad',
+    'last_name' => 'Traversy',
+    'email' => 'brad@gmail.com',
+];
+
+foreach($person as $key => $value) {
+    echo "$key - $value";
+}
+?>

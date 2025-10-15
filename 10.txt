@@ -1,0 +1,11 @@
+$_GET & $_POST Superglobals
+
+We can pass data through urls and forms using the $_GET and $_POST superglobals.
+
+Note: With $_GET you can get through urls and forms, with $_POST you can get just forms.
+
+<?php echo $_SERVER['PHP_SELF']; ?>?name=John&age=30"> Note: After that question mark those texts are actually called a query string.
+
+One of the issues with get is that anything that is in the form that hava a name will be displayed in the URL, so that's why if you're using the form to send data(e.g., blog post, log in form) or anything like that you're going want to use $_POST is much more secure. $_GET is preferable when you're just searching through stuffs.
+Note: $_GET is the default method.
+Note: In forms whatever you give a name attribute to seems like you can access it with PHP methods on the php. 
